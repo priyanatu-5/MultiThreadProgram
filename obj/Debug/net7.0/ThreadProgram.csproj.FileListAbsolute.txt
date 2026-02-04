@@ -1,0 +1,15 @@
+C:\Users\Priya\ThreadProgram\bin\Debug\net7.0\ThreadProgram.exe
+C:\Users\Priya\ThreadProgram\bin\Debug\net7.0\ThreadProgram.deps.json
+C:\Users\Priya\ThreadProgram\bin\Debug\net7.0\ThreadProgram.runtimeconfig.json
+C:\Users\Priya\ThreadProgram\bin\Debug\net7.0\ThreadProgram.dll
+C:\Users\Priya\ThreadProgram\bin\Debug\net7.0\ThreadProgram.pdb
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.csproj.AssemblyReference.cache
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.AssemblyInfoInputs.cache
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.AssemblyInfo.cs
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.csproj.CoreCompileInputs.cache
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.dll
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\refint\ThreadProgram.dll
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.pdb
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ThreadProgram.genruntimeconfig.cache
+C:\Users\Priya\ThreadProgram\obj\Debug\net7.0\ref\ThreadProgram.dll
